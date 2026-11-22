@@ -1,0 +1,8 @@
+{
+  "name": "ArthaRise",
+  "description": "Your Money. Your Goals. Your Future. Personal finance, SIP & EMI calculators, financial goal tracking, spending analytics, and Gemini AI insights for Indian users.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
